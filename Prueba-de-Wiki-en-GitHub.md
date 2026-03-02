@@ -1,0 +1,1 @@
+Bienvenido a la página principal de esta wiki. Este espacio está diseñado para documentar información importante del proyecto, centralizar conocimiento y facilitar la colaboración entre los miembros del equipo.
